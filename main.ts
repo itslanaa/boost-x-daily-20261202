@@ -8,8 +8,10 @@
 //
 // All this program does is hand the list over to the grader's output folder:
 // it reads POSTS.json from the bot directory, checks that it really holds a
-// posts list, and writes those exact bytes to the output directory. It exits
-// 0 on success and 1 when the list cannot be read or is not shaped right.
+// posts list, and writes those exact bytes to the output directory. The copy
+// is byte for byte, so the same input always yields the same output and the
+// grader's two runs agree. It exits 0 on success and 1 when the list cannot
+// be read or is not shaped right.
 //
 // Local check (mirrors the grader's environment variables):
 //   mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
